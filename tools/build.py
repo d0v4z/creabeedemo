@@ -3,7 +3,7 @@ import os,html,sys
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from data import PR,REST,K,W
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..'))
-V=2; SITE='https://creabeedemo.vercel.app/'
+V=3; SITE='https://creabeedemo.vercel.app/'
 LG=open('tools/logo.svg').read().replace(' xmlns="http://www.w3.org/2000/svg"','')
 e=lambda s:html.escape(s,quote=True)
 def T(tag,en,ar,cls='',x=''): return f'<{tag}{f" class={chr(34)}{cls}{chr(34)}" if cls else ""}{" "+x if x else ""} data-en="{e(en)}" data-ar="{e(ar)}">{html.escape(en)}</{tag}>'
